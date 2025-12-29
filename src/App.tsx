@@ -44,7 +44,7 @@ function App() {
            alert(`${turn} won the game`);
            window.location.reload();
        }
-       setTurn(turn==='X'? '0': 'X')
+       setTurn(turn==='X'? 'O': 'X')
         setState(stateCopy)
     };
 
